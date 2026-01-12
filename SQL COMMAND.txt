@@ -7,7 +7,7 @@ CREATE TABLE emp1 (
     SALARY DECIMAL(10, 2),               
     HIRE_DATE DATE                     
 );
-
+#hello
 INSERT INTO emp1 (EMP_ID, ENAME, GENDER, JOB, DEPARTMENT, SALARY, HIRE_DATE)
 VALUES 
 (101, 'Arjun Sharma', 'M', 'Manager', 10, 85000, '2023-01-15'),
@@ -34,3 +34,4 @@ VALUES
 (208, 'Jordan Scott', 'M', 'Analyst', 30, 67000, '2025-09-05'),
 (209, 'Zara Williams', 'F', 'HR Exec', 40, 55000, '2025-10-10'),
 (210, 'Tariq Aziz', 'M', 'HR Exec', 40, 55000, '2025-10-12');
+
