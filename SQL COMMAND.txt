@@ -1,0 +1,36 @@
+CREATE TABLE emp1 (
+    EMP_ID INT PRIMARY KEY,              
+    ENAME VARCHAR(50) NOT NULL,       
+    GENDER VARCHAR(1),                  
+    JOB VARCHAR(20),                    
+    DEPARTMENT INT,                  
+    SALARY DECIMAL(10, 2),               
+    HIRE_DATE DATE                     
+);
+
+INSERT INTO emp1 (EMP_ID, ENAME, GENDER, JOB, DEPARTMENT, SALARY, HIRE_DATE)
+VALUES 
+(101, 'Arjun Sharma', 'M', 'Manager', 10, 85000, '2023-01-15'),
+(102, 'Sneha Patil', 'F', 'Developer', 20, 72000, '2023-05-20'),
+(103, 'John Smith', 'M', 'Analyst', 20, 65000, '2024-02-10'),
+(104, 'Priya Das', 'F', 'HR', 30, 58000, '2022-11-05'),
+(105, 'Robert Brown', 'M', 'Salesman', 40, 50000, '2024-01-12'),
+(106, 'Linda White', 'F', 'Designer', 20, 68000, '2023-08-25'),
+(107, 'Kevin Lee', 'M', 'Clerk', 10, 42000, '2025-03-01'),
+(108, 'Sarah Jones', 'F', 'Developer', 20, 75000, '2024-06-15'),
+(109, 'David Miller', 'M', 'Manager', 30, 92000, '2021-09-30'),
+(110, 'Ayesha Khan', 'F', 'Analyst', 10, 64000, '2025-01-10');
+
+
+INSERT INTO emp1 (EMP_ID, ENAME, GENDER, JOB, DEPARTMENT, SALARY, HIRE_DATE)
+VALUES 
+(201, 'Vikram Malhotra', 'M', 'President', 10, 250000, '2020-01-01'),
+(202, 'Rohan Mehta', 'M', 'Developer', 20, 80000, '2025-06-12'),
+(203, 'Sanya Iyer', 'F', 'Developer', 20, 80000, '2025-06-12'),
+(204, 'Liam O\'Brien', 'M', 'Developer', 20, 80000, '2025-06-15'),
+(205, 'Chloe Chen', 'F', 'Developer', 20, 82000, '2025-07-01'),
+(206, 'Amit Verma', 'M', 'Analyst', 30, 65000, '2025-08-20'),
+(207, 'Meera Nair', 'F', 'Analyst', 30, 65000, '2025-08-20'),
+(208, 'Jordan Scott', 'M', 'Analyst', 30, 67000, '2025-09-05'),
+(209, 'Zara Williams', 'F', 'HR Exec', 40, 55000, '2025-10-10'),
+(210, 'Tariq Aziz', 'M', 'HR Exec', 40, 55000, '2025-10-12');
